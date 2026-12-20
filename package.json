@@ -1,0 +1,1 @@
+{"name":"facerecon","private":true,"version":"0.1.0","scripts":{"start":"node server.cjs","build":"node build.cjs","prestart":"npm run build"},"dependencies":{"@mediapipe/face_mesh":"0.4.1633559619","fflate":"0.8.2","three":"0.180.0"}}

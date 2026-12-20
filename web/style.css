@@ -1,0 +1,29 @@
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:#f4f5f2;color:#18332e;font:16px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+main{width:min(936px,92%);margin:0 auto;padding:24px 0}
+header,.title,#controls,footer,#modes{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{border-bottom:1px solid #ced9d2;padding-bottom:16px}
+header b{font:700 16px monospace;letter-spacing:2px}
+span,summary{font-size:13px;color:#48695f}header span{color:#177154}
+h1{font-size:30px;margin:18px 0 14px}
+#stage{background:radial-gradient(ellipse at center,#20433f,#0b2221);height:clamp(345px,53vh,650px);border-radius:18px;position:relative;overflow:hidden;color:#effbf4;display:grid;place-items:center}
+#empty{text-align:center;padding:12px}#empty svg{color:#8dd5ba;width:clamp(115px,19vh,190px)}
+h2{margin:8px 0 5px;font-size:21px}p{margin:4px 0;font-size:14px}#empty p{color:#bdccc9}
+video,#source,#viewer,#guide,#counter{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+video{transform:scaleX(-1)}
+#guide{width:auto;height:78%;aspect-ratio:.74;margin:auto;border:1.5px dashed #ffffffba;border-radius:50%;pointer-events:none}
+#viewer{cursor:grab;touch-action:none}#viewer:active{cursor:grabbing}
+#viewer canvas{width:100%;height:100%;display:block}
+#counter{display:grid;place-items:center;background:#11262655;font:64px monospace}
+#status{text-align:center;padding:14px 0;color:#48635a;font-size:14px}
+#controls{justify-content:center;flex-wrap:wrap;gap:8px}
+button{font:inherit;font-size:15px;font-weight:550;cursor:pointer;color:#183c34;padding:11px 21px;border:1px solid #c7d4cf;background:white;border-radius:10px}
+button:hover{border-color:#245c54}button:disabled{opacity:.5;cursor:wait}
+button.primary{background:#165747;color:white;border-color:transparent}
+button.primary:hover{background:#0a453a}
+#modes{position:absolute;bottom:12px;background:#092323df;border-radius:10px;padding:4px;gap:2px}
+#modes button{background:none;color:#ebfff5;border:0;padding:6px 12px;font-size:13px;border-radius:7px}
+#modes button[aria-pressed=true]{background:#b8ebd5;color:#183c34}
+footer{align-items:flex-start;gap:30px;margin-top:24px;border-top:1px solid #ced9d2;padding:16px 0;font-size:14px}
+footer div{flex:1}footer p{color:#526b63}summary{cursor:pointer}pre{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:600px){footer{display:block}footer div{margin:12px 0}button{padding:10px 14px}h1{font-size:25px}header b{font-size:14px}#guide{max-width:83%}#stage{height:44vh}}

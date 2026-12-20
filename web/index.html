@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval' blob:; style-src 'unsafe-inline'; img-src blob: data:; media-src blob:; connect-src blob:; worker-src blob:; base-uri 'none'; form-action 'none'">
+<title>Face Recon · 面部试拍</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<main>
+<header><b>◩　FACE RECON</b><span>●　仅在本机处理</span></header>
+<div class="title"><h1>面部试拍</h1><span>01　/　单张照片建模</span></div>
+<div id="stage">
+  <div id="empty">
+    <svg viewBox="0 0 200 228" width="164" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
+      <path d="M10 50V12H48 M152 12H190V50 M10 178V216H48 M152 216H190V178"/>
+      <g stroke-linejoin="round" opacity=".84">
+      <path d="M100 24 62 32 39 63 38 107 49 155 69 185 92 199 108 199 131 185 151 155 162 107 161 63 138 32Z"/>
+      <path d="M100 24 84 70 100 95 116 70 100 24M39 63 84 70 62 32M161 63 116 70 138 32M38 107 53 94 84 100 70 109 53 94 65 76 84 70 84 100 100 95 116 100 116 70 135 76 147 94 130 109 116 100 147 94 162 107M39 63 65 76M161 63 135 76M38 107 70 109 49 155 77 154 70 109 86 135 84 100M162 107 130 109 151 155 123 154 130 109 114 135 116 100M100 95 86 135 100 140 114 135 100 95 100 140M86 135 77 154 100 151 123 154 114 135M77 154 100 165 123 154 100 156 77 154 69 185 100 165 131 185 123 154M92 199 100 165 108 199"/>
+      </g>
+    </svg>
+    <h2>正对镜头，放松表情</h2>
+    <p>让柔光照亮两侧脸颊，保持下巴和额头完整入镜</p>
+  </div>
+  <video hidden autoplay muted playsinline></video>
+  <div id="guide" hidden></div>
+  <canvas id="source" hidden></canvas>
+  <div id="viewer" hidden></div>
+  <div id="counter" hidden></div>
+  <div id="modes" hidden><button id="texture">照片</button><button id="clay">白模</button><button id="wire">网格</button><button id="reset">复位</button></div>
+</div>
+<div id="status" role="status">正在准备离线组件…</div>
+<div id="controls">
+  <button class="primary" id="start" disabled>开启摄像头</button>
+  <button id="choose" disabled>导入正面照</button>
+  <input type="file" accept="image/jpeg,image/png,image/webp" hidden id="file">
+  <button id="shoot" hidden class="primary">3 秒后拍摄</button>
+  <button id="stop" hidden>关闭摄像头</button>
+  <button id="save" hidden class="primary">保存模型与照片 ↓</button>
+  <button id="clear" hidden>清空</button>
+</div>
+<footer>
+<div><b>预览精度</b><p>单张照片估算 468 个面部点，深度为相对值。只覆盖脸部正面，无法测量毛孔和实际尺寸。</p></div>
+<div><b>本地存档</b><p>保存的 ZIP 包含照片、OBJ 网格与材质。解压后在 Blender 导入 OBJ，切换到材质预览。未保存的结果会随页面关闭而丢失。</p></div>
+</footer>
+<details><summary>组件与许可</summary><pre><!--LICENSES--></pre></details>
+</main>
+<script>/*ASSETS*/</script>
+<script type="module">/*APP*/</script>
+</body></html>
